@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แอปสอนอัลกุรอาน</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap');
+        
+        .thai-font { font-family: 'Noto Sans Thai', sans-serif; }
+        .arabic-font { font-family: 'Amiri', serif; }
+        
+        .surah-card {
+            transition: all 0.3s ease;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .surah-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+        
+        .verse-line {
+            transition: all 0.2s ease;
+            border-left: 4px solid transparent;
+        }
+        
+        .verse-line:hover {
+            border-left-color: #fbbf24;
+            background-color: rgba(251, 191, 36, 0.1);
+        }
+        
+        .floating-animation {
+            animation: float 4s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.6s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 min-h-screen thai-font">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-6">
+            <div class="flex items-center justify-center space-x-4">
+                <div class="text-4xl floating-animation">📖</div>
+                <div class="text-center">
+                    <h1 class="text-3xl font-bold text-indigo-800">แอปสอนอัลกุรอาน</h1>
+                    <p class="text-indigo-600">เรียนรู้ซูเราะห์สำคัญ</p>
+                </div>
+                <div class="text-4xl floating-animation">🕌</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <!-- Introduction Section -->
+        <section class="text-center mb-16 fade-in">
+            <h2 class="text-5xl font-bold text-gray-800 mb-6">เรียนรู้อัลกุรอาน</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                ศึกษาซูเราะห์สำคัญในอัลกุรอาน พร้อมความหมายและคำแปลภาษาไทย 
+                เพื่อความเข้าใจที่ลึกซึ้งและการปฏิบัติที่ถูกต้อง
+            </p>
+        </section>
+
+        <!-- Surahs Grid -->
+        <section class="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            <!-- Al-Fatihah -->
+            <div class="surah-card rounded-2xl p-8 text-white shadow-xl fade-in">
+                <div class="text-center mb-8">
+                    <div class="text-6xl mb-4">🕌</div>
+                    <h3 class="text-3xl font-bold mb-2">ซูเราะห์ อัล-ฟาตีฮะห์</h3>
+                    <p class="text-blue-100 text-lg">บทเปิด • 7 อายะห์</p>
+                    <div class="w-24 h-1 bg-white/30 mx-auto mt-4 rounded-full"></div>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 1</div>
+                        <div class="text-white">ด้วยพระนามของอัลลอฮ์ ผู้ทรงเมตตา ผู้ทรงกรุณา</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 2</div>
+                        <div class="text-white">การสรรเสริญทั้งปวงเป็นของอัลลอฮ์ ผู้เป็นพระเจ้าแห่งสากลโลก</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            الرَّحْمَٰنِ الرَّحِيمِ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 3</div>
+                        <div class="text-white">ผู้ทรงเมตตา ผู้ทรงกรุณา</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            مَالِكِ يَوْمِ الدِّينِ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 4</div>
+                        <div class="text-white">ผู้ทรงเป็นเจ้าแห่งวันพิพากษา</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 5</div>
+                        <div class="text-white">พระองค์เท่านั้นที่เราเคารพบูชา และพระองค์เท่านั้นที่เราขอความช่วยเหลือ</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 6</div>
+                        <div class="text-white">ขอทรงนำเราไปสู่ทางที่ถูกต้อง</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 7</div>
+                        <div class="text-white">ทางของผู้ที่พระองค์ทรงประทานพรแก่เขา ไม่ใช่ทางของผู้ที่ถูกพระพิโรธ และไม่ใช่ทางของผู้หลงผิด</div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 p-6 bg-white/10 rounded-xl backdrop-blur-sm">
+                    <h4 class="text-xl font-semibold mb-3 text-yellow-200">💡 ความสำคัญ</h4>
+                    <p class="text-blue-100 leading-relaxed">
+                        ซูเราะห์อัล-ฟาตีฮะห์เป็นบทเปิดของอัลกุรอาน เรียกว่า "อุมมุล กิตาบ" (มารดาแห่งคัมภีร์) 
+                        เป็นซูเราะห์ที่สำคัญที่สุดและต้องอ่านในการละหมาดทุกรอกอะห์
+                    </p>
+                </div>
+            </div>
+
+            <!-- Al-Ikhlas -->
+            <div class="surah-card rounded-2xl p-8 text-white shadow-xl fade-in">
+                <div class="text-center mb-8">
+                    <div class="text-6xl mb-4">✨</div>
+                    <h3 class="text-3xl font-bold mb-2">ซูเราะห์ อัล-อิคลาศ</h3>
+                    <p class="text-blue-100 text-lg">ความบริสุทธิ์ • 4 อายะห์</p>
+                    <div class="w-24 h-1 bg-white/30 mx-auto mt-4 rounded-full"></div>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            قُلْ هُوَ اللَّهُ أَحَدٌ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 1</div>
+                        <div class="text-white">จงกล่าวเถิด พระองค์คืออัลลอฮ์ ผู้ทรงเป็นหนึ่งเดียว</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            اللَّهُ الصَّمَدُ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 2</div>
+                        <div class="text-white">อัลลอฮ์ ผู้ทรงเป็นที่พึ่งพิงของทุกสิ่ง</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            لَمْ يَلِدْ وَلَمْ يُولَدْ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 3</div>
+                        <div class="text-white">พระองค์ไม่ได้ให้กำเนิดและไม่ได้เกิดมา</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 4</div>
+                        <div class="text-white">และไม่มีผู้ใดเป็นเทียบเท่ากับพระองค์</div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 p-6 bg-white/10 rounded-xl backdrop-blur-sm">
+                    <h4 class="text-xl font-semibold mb-3 text-yellow-200">💡 ความสำคัญ</h4>
+                    <p class="text-blue-100 leading-relaxed">
+                        ซูเราะห์นี้กล่าวถึงความเป็นหนึ่งเดียวของอัลลอฮ์ (เตาฮีด) 
+                        ซึ่งเป็นหลักการสำคัญที่สุดในอิสลาม การอ่าน 1 ครั้งเท่ากับอ่านอัลกุรอาน 1 ใน 3
+                    </p>
+                </div>
+            </div>
+
+            <!-- Al-Falaq -->
+            <div class="surah-card rounded-2xl p-8 text-white shadow-xl fade-in">
+                <div class="text-center mb-8">
+                    <div class="text-6xl mb-4">🌅</div>
+                    <h3 class="text-3xl font-bold mb-2">ซูเราะห์ อัล-ฟะลัก</h3>
+                    <p class="text-blue-100 text-lg">รุ่งอรุณ • 5 อายะห์</p>
+                    <div class="w-24 h-1 bg-white/30 mx-auto mt-4 rounded-full"></div>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 1</div>
+                        <div class="text-white">จงกล่าวเถิด ข้าขอความคุ้มครองจากพระเจ้าแห่งรุ่งอรุณ</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            مِن شَرِّ مَا خَلَقَ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 2</div>
+                        <div class="text-white">จากความชั่วร้ายของสิ่งที่พระองค์ทรงสร้าง</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 3</div>
+                        <div class="text-white">และจากความชั่วร้ายของความมืดมิดเมื่อมันปกคลุม</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 4</div>
+                        <div class="text-white">และจากความชั่วร้ายของผู้หญิงที่เป่าลมใส่ปม</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 5</div>
+                        <div class="text-white">และจากความชั่วร้ายของผู้อิจฉาเมื่อเขาอิจฉา</div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 p-6 bg-white/10 rounded-xl backdrop-blur-sm">
+                    <h4 class="text-xl font-semibold mb-3 text-yellow-200">💡 ความสำคัญ</h4>
+                    <p class="text-blue-100 leading-relaxed">
+                        เป็นซูเราะห์แห่งการขอความคุ้มครอง จากความชั่วร้ายต่างๆ 
+                        รวมถึงเวทมนตร์และความอิจฉา อ่านเพื่อขอความปลอดภัย
+                    </p>
+                </div>
+            </div>
+
+            <!-- An-Nas -->
+            <div class="surah-card rounded-2xl p-8 text-white shadow-xl fade-in">
+                <div class="text-center mb-8">
+                    <div class="text-6xl mb-4">👥</div>
+                    <h3 class="text-3xl font-bold mb-2">ซูเราะห์ อัน-นาส</h3>
+                    <p class="text-blue-100 text-lg">มนุษย์ • 6 อายะห์</p>
+                    <div class="w-24 h-1 bg-white/30 mx-auto mt-4 rounded-full"></div>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            قُلْ أَعُوذُ بِرَبِّ النَّاسِ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 1</div>
+                        <div class="text-white">จงกล่าวเถิด ข้าขอความคุ้มครองจากพระเจ้าแห่งมนุษย์</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            مَلِكِ النَّاسِ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 2</div>
+                        <div class="text-white">ผู้ทรงเป็นกษัตริย์ของมนุษย์</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            إِلَٰهِ النَّاسِ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 3</div>
+                        <div class="text-white">ผู้ทรงเป็นพระเจ้าของมนุษย์</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 4</div>
+                        <div class="text-white">จากความชั่วร้ายของผู้กระซิบที่หลบซ่อน</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 5</div>
+                        <div class="text-white">ผู้ที่กระซิบในอกของมนุษย์</div>
+                    </div>
+                    
+                    <div class="verse-line p-4 rounded-lg bg-white/10 backdrop-blur-sm">
+                        <div class="arabic-font text-right text-2xl mb-3 leading-relaxed">
+                            مِنَ الْجِنَّةِ وَالنَّاسِ
+                        </div>
+                        <div class="text-blue-100 text-sm mb-2">อายะห์ที่ 6</div>
+                        <div class="text-white">จากหมู่ญิน และมนุษย์</div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 p-6 bg-white/10 rounded-xl backdrop-blur-sm">
+                    <h4 class="text-xl font-semibold mb-3 text-yellow-200">💡 ความสำคัญ</h4>
+                    <p class="text-blue-100 leading-relaxed">
+                        ขอความคุ้มครองจากการกระซิบของปีศาจ ทั้งจากญินและมนุษย์ 
+                        ที่พยายามชักนำให้ทำความผิด เป็นซูเราะห์สุดท้ายของอัลกุรอาน
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Summary Section -->
+        <section class="mt-16 max-w-4xl mx-auto">
+            <div class="bg-white rounded-2xl shadow-xl p-8 fade-in">
+                <div class="text-center mb-8">
+                    <h3 class="text-3xl font-bold text-gray-800 mb-4">📚 สรุปการเรียนรู้</h3>
+                    <div class="w-24 h-1 bg-indigo-500 mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="text-2xl">🕌</div>
+                            <div>
+                                <h4 class="font-semibold text-lg text-gray-800">อัล-ฟาตีฮะห์</h4>
+                                <p class="text-gray-600">บทเปิด - ซูเราะห์สำคัญที่สุด ต้องอ่านในละหมาด</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="text-2xl">✨</div>
+                            <div>
+                                <h4 class="font-semibold text-lg text-gray-800">อัล-อิคลาศ</h4>
+                                <p class="text-gray-600">ความบริสุทธิ์ - เกี่ยวกับความเป็นหนึ่งเดียวของอัลลอฮ์</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="text-2xl">🌅</div>
+                            <div>
+                                <h4 class="font-semibold text-lg text-gray-800">อัล-ฟะลัก</h4>
+                                <p class="text-gray-600">รุ่งอรุณ - ขอความคุ้มครองจากความชั่วร้าย</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="text-2xl">👥</div>
+                            <div>
+                                <h4 class="font-semibold text-lg text-gray-800">อัน-นาส</h4>
+                                <p class="text-gray-600">มนุษย์ - ขอความคุ้มครองจากการกระซิบของปีศาจ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12 mt-16">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <div class="text-4xl mb-4">📖</div>
+            <h3 class="text-2xl font-bold mb-4">แอปสอนอัลกุรอาน</h3>
+            <p class="text-gray-300 mb-6">เรียนรู้อัลกุรอานด้วยความเข้าใจที่ลึกซึ้ง</p>
+            <div class="text-sm text-gray-400">
+                สร้างด้วยความตั้งใจเพื่อการศึกษาและเผยแพร่ความรู้
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards
+        document.querySelectorAll('.surah-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+
+        // Add hover effects for verse lines
+        document.querySelectorAll('.verse-line').forEach(line => {
+            line.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateX(10px)';
+            });
+            
+            line.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateX(0)';
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97cb1d5de2232db0',t:'MTc1NzQ2NzM1MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
